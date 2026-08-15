@@ -36,8 +36,6 @@ angular.module('typeahead-focus', [])
             //force trigger the popup
             ngModel.$setViewValue(' ');
 
-            //set the actual value in case there was already a value in the input
-            ngModel.$setViewValue(viewValue || ' ');
           }
 
           /* trigger the popup on 'click' because 'focus'
